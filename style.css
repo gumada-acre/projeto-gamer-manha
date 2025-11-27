@@ -99,6 +99,7 @@ nav{
 .produtos{
 height: 380px;
 width: 250px;
+
 }
 
 .valor{
@@ -109,9 +110,11 @@ width: 250px;
 }
 
 .card-texto{
+    border-radius: 5px;
     display: flex;
     justify-content: center;
-    
+    flex-direction: column;
+    align-items: center;
 }
 .card{
     width: 250px;
@@ -142,4 +145,59 @@ width: 250px;
 
 .verde{
     background-color: green;
+}
+
+.preto{
+    background-color: black;
+}
+
+.roxo{
+    background-color: blueviolet;
+}
+
+.verde-claro{
+    background-color: chartreuse;
+}
+
+.ciano{
+    background-color: aqua;
+}
+
+.caixa-cores {
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+}
+
+.produtos{
+height: 380px;
+width: 250px;
+
+}
+
+.carousel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+}
+.banner1{
+height: 450px;
+    width: 850px;
+    background-image: url(assents/x-box.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    
+}
+ul{
+
+    display: flex;
+    flex-direction: row;
+}
+
+li{
+    list-style: none;
 }
